@@ -2,11 +2,10 @@
 
 This is the new project-portfolio:
 
-1.home
+1.home(name+photo)
 
-2.project
+2.project(work)
 
-3.contact
+3.contact(mail and password)
 
-/*obs: using Ai for mdf the image*/
-
+/_obs: using Ai for mdf the image_/
