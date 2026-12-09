@@ -94,7 +94,7 @@ nav a.active {
   color: #d6c5c7;
 }
 
-/* BUTTON (works for <button> and for the CSS-only <label class="btn">) */
+/* BUTTON*/
 button,
 .btn {
   display: inline-block;
@@ -118,7 +118,7 @@ button:hover,
   box-shadow: 0 0 25px #ff2438;
 }
 
-/* CSS-ONLY CLICK MESSAGE */
+/* CLICK MESSAGE */
 .toggle:checked ~ .message {
   display: block;
 }
