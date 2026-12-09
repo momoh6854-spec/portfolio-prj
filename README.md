@@ -1,12 +1,12 @@
 # portfolio-prj
 
-this is our portfolio come to see what we got inside welcome :
+This is the new project-portfolio:
+
 1.home
 
 2.project
 
 3.contact
 
---using Ai modif for the image with
+/*obs: using Ai for mdf the image*/
 
-red
