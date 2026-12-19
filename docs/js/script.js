@@ -41,7 +41,7 @@ if (themeBtn !== null) {
   });
 }
 
-body.classList.add("red-mode");
+body.classList.add("light-mode");
 
 mettreAJourBoutonTheme();
 mettreAJourIllustration();
