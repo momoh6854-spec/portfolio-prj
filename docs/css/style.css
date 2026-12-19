@@ -1,32 +1,32 @@
 :root {
-  --fond: #050505;
-  --lueur: #52000d;
-  --carte: rgba(20, 6, 9, 0.88);
-  --bord: rgba(255, 45, 61, 0.35);
-  --texte: #f3f4f6;
-  --gris: #b9a6aa;
-  --rouge: #ff2d3d;
+  --background: #050505;
+  --glow-drk: #52000d;
+  --card-: rgba(20, 6, 9, 0.88);
+  --border-clr: rgba(255, 45, 61, 0.35);
+  --text-clr: #f3f4f6;
+  --second-txt: #b9a6aa;
+  --prm-clr: #ff2d3d;
 }
 
 body.light-mode {
-  --fond: #f5f5f7;
-  --lueur: #ead4d8;
-  --carte: #ffffff;
-  --bord: rgba(196, 22, 38, 0.3);
-  --texte: #18181b;
-  --gris: #52525b;
-  --rouge: #c41626;
+  --background: #ffffff;
+  --glow-drk: #f3e4e7;
+  --card-: #f5f5f7;
+  --border-clr: rgba(196, 22, 38, 0.3);
+  --text-clr: #18181b;
+  --second-txt: #52525b;
+  --prm-clr: #c41626;
 }
 
 body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  color: var(--texte);
+  color: var(--text-clr);
   background: radial-gradient(
     circle at 50% 18%,
-    var(--lueur) 0%,
-    var(--fond) 72%
+    var(--glow-drk) 0%,
+    var(--background) 72%
   );
   background-attachment: fixed;
 }
@@ -34,34 +34,34 @@ body {
 .site-nav,
 .site-footer {
   background-color: rgba(5, 5, 5, 0.92);
-  border-color: rgba(255, 255, 255, 0.1);
 }
 
 .site-nav {
   border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
+
 .site-footer {
   border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .navbar-nav .nav-link.active {
-  color: var(--rouge);
-  border-bottom: 2px solid var(--rouge);
+  color: var(--prm-clr);
+  border-bottom: 2px solid var(--prm-clr);
 }
 
 .hero-panel,
 .surface-card {
-  background-color: var(--carte);
-  color: var(--texte);
-  border: 1px solid var(--bord);
+  background-color: var(--card-);
+  color: var(--text-clr);
+  border: 1px solid var(--border-clr);
 }
 
 .surface-card:hover {
-  border-color: var(--rouge);
+  border-color: var(--prm-clr);
 }
 
 .text-muted-custom {
-  color: var(--gris);
+  color: var(--second-txt);
 }
 
 .portrait-ring {
@@ -69,7 +69,7 @@ body {
   height: 190px;
   border-radius: 50%;
   padding: 4px;
-  border: 3px solid var(--rouge);
+  border: 3px solid var(--prm-clr);
   overflow: hidden;
 }
 
@@ -82,14 +82,14 @@ body {
 
 .custom-input {
   background-color: transparent;
-  color: var(--texte);
-  border-color: var(--bord);
+  color: var(--text-clr);
+  border-color: var(--border-clr);
 }
 
 .custom-input:focus {
   background-color: transparent;
-  color: var(--texte);
-  border-color: var(--rouge);
+  color: var(--text-clr);
+  border-color: var(--prm-clr);
   box-shadow: none;
 }
 
