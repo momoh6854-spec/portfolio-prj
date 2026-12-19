@@ -1,9 +1,6 @@
 const themeBtn = document.querySelector("#theme-btn");
 const body = document.querySelector("body");
 const modeIllu = document.querySelector("#mode-illu");
-const navLinks = document.querySelectorAll(".nav-link");
-
-const modes = ["red", "light"];
 
 function mettreAJourIllustration() {
   if (modeIllu === null) {
@@ -29,24 +26,9 @@ function mettreAJourBoutonTheme() {
   }
 }
 
-for (const lien of navLinks) {
-  lien.addEventListener("click", function () {
-    for (const autreLien of navLinks) {
-      autreLien.classList.remove("active");
-    }
-    lien.classList.add("active");
-  });
-}
-
 if (themeBtn !== null) {
   themeBtn.addEventListener("click", function () {
-    let modeActuel = modes[0];
-
     if (body.classList.contains("light-mode") === true) {
-      modeActuel = modes[1];
-    }
-
-    if (modeActuel === "light") {
       body.classList.remove("light-mode");
       body.classList.add("red-mode");
     } else {
@@ -60,5 +42,6 @@ if (themeBtn !== null) {
 }
 
 body.classList.add("red-mode");
+
 mettreAJourBoutonTheme();
 mettreAJourIllustration();
