@@ -1,13 +1,20 @@
-# portfolio-prj
+# Portfolio — Mohamed Sid Atmane
 
-This is the new project-portfolio:
+Personal portfolio website built for my Bachelor 1 AI front-end web development course.
 
-1.home(name+photo) done
+## Pages
 
-2.project(work) still
+- `index.html` — Home page with a short presentation and profile photo
+- `project.html` — Projects page (Drones Presentation on GitHub and planned projects)
+- `contact.html` — Contact page
 
-3.contact(mail and password) done
+## Technologies Used
 
-/_obs: using Ai for mdf the image_/
+- HTML5
+- Bootstrap 5
+- CSS
+- JavaScript (— dark/red and light mode toggle)
 
-/_last date is : 20/12/2026 : done_/
+## Live Site for the site
+
+[View Portfolio](https://momoh6854-spec.github.io/portfolio-prj/)
